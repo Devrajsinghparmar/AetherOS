@@ -1,0 +1,29 @@
+# Core LangChain & LCEL (Runnables)
+langchain>=1.0.0
+langchain-core>=1.0.0
+langchain-community>=0.4.0
+
+# Multi-Agent & ReAct Agent Framework
+langgraph>=1.0.0
+
+# LLM Providers
+langchain-groq==1.2.1
+groq==1.7.0
+langchain-openai>=1.0.0
+openai>=1.50.0
+
+# Frontend
+streamlit>=1.50.0
+
+# Search & Web Scraping Tools
+tavily-python>=0.5.0
+beautifulsoup4>=4.12.0
+requests>=2.32.0
+lxml>=5.3.0
+
+# Environment & Data Validation
+python-dotenv>=1.0.1
+pydantic>=2.9.0
+
+# Terminal output (pipeline.py)
+rich>=13.0.0

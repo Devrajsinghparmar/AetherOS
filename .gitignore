@@ -1,0 +1,37 @@
+# Environment & API Secrets
+.env
+.env.*
+*.pem
+*.key
+.streamlit/secrets.toml
+
+# Python Virtual Environments
+.venv/
+venv/
+env/
+ENV/
+
+# Python Bytecode & Cache
+__pycache__/
+*.py[cod]
+*$py.class
+*.egg-info/
+.pytest_cache/
+.ruff_cache/
+.mypy_cache/
+
+# AetherOS Virtual Drive & Session Memory
+drive/*
+!drive/.gitkeep
+**/.history.json
+
+# IDE & OS Files
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Logs & Temporary Exports
+*.log
+*.zip
